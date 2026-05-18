@@ -1,7 +1,7 @@
 # QR Menü Uygulaması
 
 - **Müşteri Menüsü:** [Menüyü Görüntüle](http://sidkiustabingol.com/qr/)
-- **Bizi ziyaret et:** [Web Sitemiz](http://artchille.com)
+- **Bizi ziyaret et:** [Artchille](http://artchille.com)
 
 ## 📱 Proje Açıklaması
 
